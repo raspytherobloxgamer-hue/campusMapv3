@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Map Login</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #e8f0f3; /* same background */
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .top-bar {
+      width: 100%;
+      background-color: brown;
+      color: white;
+      font-family: Arial, sans-serif;
+      font-size: 28px;
+      font-weight: bold;
+      padding: 20px 40px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      position: fixed; /* stays at top */
+      top: 0;
+      left: 0;
+    }
+
+    .top-bar img {
+      height: 50px;
+      width: auto;
+    }
+
+    .login-container {
+      margin-top: 120px; /* push below top-bar */
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      background-color: brown;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .login-container button:hover {
+      background-color: brown;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <img src="/images/loalogo.png">
+    Interactive Campus Map Prototype
+  </div>
+
+  <div class="login-container">
+    <h2>Welcome</h2>
+    <form onsubmit="redirectToMap(event)">
+      <input type="text" placeholder="Student LRN" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Access Map</button>
+    </form>
+  </div>
+
+  <script>
+    function redirectToMap(e) {
+      e.preventDefault(); 
+      window.location.href = "floor1.html"; 
+    }
+  </script>
+</body>
+</html>
